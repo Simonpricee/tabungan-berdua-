@@ -1,0 +1,6 @@
+{
+  "name": "Joint Savings Tracker",
+  "description": "A collaborative fintech savings tracker with digital banking UI, contributions statistics, streaks, and real-time Supabase cloud sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
